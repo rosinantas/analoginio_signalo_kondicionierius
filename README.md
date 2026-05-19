@@ -1,0 +1,1 @@
+# analoginio_signalo_kondicionierius
