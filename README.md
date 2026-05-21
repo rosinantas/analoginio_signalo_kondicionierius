@@ -1,1 +1,2 @@
+Analoginis signalo kondicionierius - PT100 temperatūros jutiklio kondicionieriaus projektavimas ir simuliacija LTspice. Suprojektuota tiltelio, instrumentinio stiprintuvo ir aktyvaus filtro grandinė, užtikrinanti 0 – 5V išėjimą nuo -10°C iki 400°C. Atlikta tolerancijų analizė, pridėtos apsaugos nuo viršįtampių
 <img width="1482" height="442" alt="Screenshot 2026-05-19 010948" src="https://github.com/user-attachments/assets/7e1f7752-36df-427d-a553-455aa12c707a" />
